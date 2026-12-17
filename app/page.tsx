@@ -87,16 +87,6 @@ export default function Home() {
           </a>
         </div>
       </section>
-
-      {/* STATISTIK */}
-      <section className="border-y border-gray-200 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4 md:px-6 py-8 md:py-12 grid grid-cols-3 gap-2 md:gap-8 text-center divide-x divide-gray-200">
-          <div><p className="text-2xl md:text-4xl font-bold">100+</p><p className="text-[10px] md:text-sm font-medium text-gray-500 mt-1 uppercase tracking-wide">AC Terlayani</p></div>
-          <div><p className="text-2xl md:text-4xl font-bold">4.9/5</p><p className="text-[10px] md:text-sm font-medium text-gray-500 mt-1 uppercase tracking-wide">Rating</p></div>
-          <div><p className="text-2xl md:text-4xl font-bold">100%</p><p className="text-[10px] md:text-sm font-medium text-gray-500 mt-1 uppercase tracking-wide">Garansi</p></div>
-        </div>
-      </section>
-
       {/* LAYANAN SECTION */}
       <section id="layanan" className="py-16 md:py-24 px-4 md:px-6">
         <div className="max-w-6xl mx-auto">
