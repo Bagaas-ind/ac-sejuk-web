@@ -146,7 +146,11 @@ export default function Home() {
             </div>
             <div>
               <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Alamat Lengkap</label>
-              <textarea required rows={2} className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, alamat: e.target.value})} placeholder="Alamat lengkap..." />
+              <textarea required rows={2} autoComplete="street-address" className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, alamat: e.target.value})} placeholder="Alamat lengkap..." />
+            </div>
+            <div>
+              <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2" htmlFor="catatan">Catatan Tambahan (Opsional)</label>
+              <textarea id="catatan" rows={2} maxLength={500} className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, catatan: e.target.value})} placeholder="Detail keluhan atau waktu yang diinginkan..." />
             </div>
             <button type="submit" className="w-full bg-gray-900 text-white font-semibold py-3 md:py-4 rounded-full text-sm md:text-base hover:bg-gray-700 transition-colors flex justify-center items-center gap-2">
               Kirim Pesanan via WhatsApp <MessageCircle className="w-4 h-4 md:w-5 md:h-5" />
