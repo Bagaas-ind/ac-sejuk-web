@@ -122,12 +122,12 @@ export default function Home() {
           <form onSubmit={kirimWA} className="space-y-4 md:space-y-6 bg-white p-5 md:p-10 border border-gray-200 rounded-2xl shadow-sm">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div>
-                <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Nama Lengkap</label>
-                <input required type="text" className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, nama: e.target.value})} placeholder="Nama Anda" />
+                <label htmlFor="nama" className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Nama Lengkap</label>
+                <input id="nama" required type="text" autoComplete="name" maxLength={100} className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, nama: e.target.value})} placeholder="Nama Anda" />
               </div>
               <div>
-                <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Nomor WhatsApp</label>
-                <input required type="tel" inputMode="tel" autoComplete="tel" pattern="[0-9+()\\s-]{8,20}" maxLength={20} title="Masukkan nomor telepon 8–20 karakter menggunakan angka dan tanda +, spasi, atau tanda hubung." className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, noHP: e.target.value})} placeholder="0812..." />
+                <label htmlFor="noHP" className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Nomor WhatsApp</label>
+                <input required id="noHP" type="tel" inputMode="tel" autoComplete="tel" pattern="[0-9+()\\s-]{8,20}" maxLength={20} title="Masukkan nomor telepon 8–20 karakter menggunakan angka dan tanda +, spasi, atau tanda hubung." className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, noHP: e.target.value})} placeholder="0812..." />
               </div>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
