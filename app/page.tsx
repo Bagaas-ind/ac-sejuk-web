@@ -18,11 +18,18 @@ export default function Home() {
 
   const kirimWA = (e: React.FormEvent) => {
     e.preventDefault();
+    const nama = form.nama.trim();
+    const noHP = form.noHP.trim();
+    const alamat = form.alamat.trim();
+    if (!nama || !noHP || !alamat) {
+      alert("Nama, nomor WhatsApp, dan alamat wajib diisi.");
+      return;
+    }
     let pesan = `Halo Admin AC Sejuk TITL,\n\nSaya ingin memesan layanan AC:\n\n`;
-    pesan += `*Nama:* ${form.nama}\n*No HP:* ${form.noHP}\n*Layanan:* ${form.layanan}\n*Kapasitas:* ${form.kapasitas}\n*Jumlah:* ${form.jumlah} Unit\n*Alamat:* ${form.alamat}\n`;
-    if(form.catatan) pesan += `*Catatan:* ${form.catatan}\n`;
+    pesan += `*Nama:* ${nama}\n*No HP:* ${noHP}\n*Layanan:* ${form.layanan}\n*Kapasitas:* ${form.kapasitas}\n*Jumlah:* ${form.jumlah} Unit\n*Alamat:* ${alamat}\n`;
+    if(form.catatan.trim()) pesan += `*Catatan:* ${form.catatan.trim()}\n`;
     
-    window.open(`https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`, '_blank');
+    window.open(`https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`, '_blank', 'noopener,noreferrer');
   };
 
   const layanan = [
