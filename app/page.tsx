@@ -132,21 +132,21 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
               <div>
-                <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Jenis Layanan</label>
-                <select className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none bg-white" onChange={e => setForm({...form, layanan: e.target.value})}>
+                <label htmlFor="layanan" className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Jenis Layanan</label>
+                <select id="layanan" className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none bg-white" onChange={e => setForm({...form, layanan: e.target.value})}>
                   {layanan.map((l, i) => (
                     <option key={i} value={l.title}>{l.title}</option>
                   ))}
                 </select>
               </div>
               <div>
-                <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Jumlah Unit</label>
-                <input required type="number" min="1" max="20" step="1" value={form.jumlah} className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, jumlah: Math.min(20, Math.max(1, Number.parseInt(e.target.value, 10) || 1))})} />
+                <label htmlFor="jumlah" className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Jumlah Unit</label>
+                <input id="jumlah" required type="number" min="1" max="20" step="1" value={form.jumlah} className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, jumlah: Math.min(20, Math.max(1, Number.parseInt(e.target.value, 10) || 1))})} />
               </div>
             </div>
             <div>
-              <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Alamat Lengkap</label>
-              <textarea required rows={2} autoComplete="street-address" className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, alamat: e.target.value})} placeholder="Alamat lengkap..." />
+              <label htmlFor="alamat" className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2">Alamat Lengkap</label>
+              <textarea id="alamat" required rows={2} autoComplete="street-address" className="w-full p-2.5 md:p-3 text-sm md:text-base border border-gray-300 rounded-lg focus:ring-2 focus:ring-gray-900 outline-none" onChange={e => setForm({...form, alamat: e.target.value})} placeholder="Alamat lengkap..." />
             </div>
             <div>
               <label className="block text-xs md:text-sm font-medium text-gray-700 mb-1 md:mb-2" htmlFor="catatan">Catatan Tambahan (Opsional)</label>
