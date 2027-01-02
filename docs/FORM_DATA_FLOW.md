@@ -14,3 +14,9 @@ The form may include a customer's name, phone number, service type, AC capacity,
 - Avoid placing customer information in query strings sent to unrelated analytics or third-party services.
 
 This document describes the expected flow; verify the implementation before making privacy claims to customers.
+
+## Form quality checks
+
+Before publishing a form change, verify required-field feedback, phone-number formatting, message encoding for spaces and non-ASCII text, and behavior when WhatsApp cannot be opened. Preserve the entered values when validation fails so the customer does not need to retype the request.
+
+Keep the confirmation copy accurate: opening WhatsApp is a handoff to the customer, not proof that the business received or accepted a service request.
